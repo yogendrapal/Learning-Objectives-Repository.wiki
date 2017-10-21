@@ -13,3 +13,11 @@ Add this taxonomy term to learning objectives using entity reference field.
 
 * special_taxonomy_tagging_in_body Module create a problem and should not be installed. *
 
+### Search Functionality
+installed Search API module
+
+### Views related modules
+Views Bootstrap
+
+### User Dashboard
+Charts module will be useful to represent visual information. (not installing now)
